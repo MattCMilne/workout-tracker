@@ -1,0 +1,1234 @@
+[
+  {
+    "week": 1,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 14,
+        "weight": 20
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 18,
+        "weight": 45
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 20
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 18,
+        "weight": 40
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 20
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 50
+      }
+    ]
+  },
+  {
+    "week": 1,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 18,
+        "weight": 5
+      },
+      {
+        "name": "Leg Press Machine",
+        "videoUrl": "https://youtube.com/video/3ay5clgGzCM/edit",
+        "warmup": "10r 40w & 8r 50w",
+        "sets": 3,
+        "reps": 14,
+        "weight": 70
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 55
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 40
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 20
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 50
+      }
+    ]
+  },
+  {
+    "week": 1,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 14,
+        "weight": 25
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 55
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 35
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 20
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 50
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 17,
+        "weight": 50
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 20
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 17,
+        "weight": 45
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 60
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 19,
+        "weight": 5
+      },
+      {
+        "name": "Leg Press Machine",
+        "videoUrl": "https://youtube.com/video/3ay5clgGzCM/edit",
+        "warmup": "10r 40w & 8r 50w",
+        "sets": 3,
+        "reps": 13,
+        "weight": 80
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 60
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 45
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 60
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 13,
+        "weight": 30
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 55
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 15
+      },
+      {
+        "name": "Arm Curl Machine",
+        "videoUrl": "https://player.vimeo.com/video/1093849325?h=4b426c9750",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 40
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 60
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 12,
+        "weight": 25
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 16,
+        "weight": 60
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 16,
+        "weight": 20
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 16,
+        "weight": 55
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 65
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 12,
+        "weight": 85
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 70
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 50
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 65
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 14,
+        "weight": 30
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 70
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 15
+      },
+      {
+        "name": "Arm Curl Machine",
+        "videoUrl": "https://player.vimeo.com/video/1093849325?h=4b426c9750",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 45
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 65
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 13,
+        "weight": 25
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 70
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 30
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 60
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 70
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 11,
+        "weight": 95
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 75
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 60
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 70
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 11,
+        "weight": 35
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 70
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 45
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 15,
+        "weight": 30
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 70
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 10,
+        "weight": 30
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 75
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 30
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 14,
+        "weight": 70
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 80
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 10,
+        "weight": 105
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 80
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 65
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 80
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 10,
+        "weight": 40
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 85
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 20
+      },
+      {
+        "name": "Arm Curl Machine",
+        "videoUrl": "https://player.vimeo.com/video/1093849325?h=4b426c9750",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 50
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 10,
+        "weight": 80
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 9,
+        "weight": 35
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 85
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 30
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 13,
+        "weight": 75
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 85
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 13,
+        "weight": 10
+      },
+      {
+        "name": "Leg Press Machine",
+        "videoUrl": "https://youtube.com/video/3ay5clgGzCM/edit",
+        "warmup": "10r 40w & 8r 50w",
+        "sets": 3,
+        "reps": 9,
+        "weight": 115
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 90
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 70
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 85
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 9,
+        "weight": 45
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 85
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 55
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 85
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 10,
+        "weight": 35
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 90
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 40
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 80
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 90
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 14,
+        "weight": 10
+      },
+      {
+        "name": "Leg Press Machine",
+        "videoUrl": "https://youtube.com/video/3ay5clgGzCM/edit",
+        "warmup": "10r 40w & 8r 50w",
+        "sets": 3,
+        "reps": 8,
+        "weight": 125
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 95
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 75
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 90
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 10,
+        "weight": 45
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 100
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 60
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 12,
+        "weight": 40
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 8,
+        "weight": 90
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "day": 1,
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "videoUrl": "https://www.youtube.com/watch?v=4ILDeNDiptE",
+        "warmup": "10r 12.5w & 8r 15w",
+        "sets": 3,
+        "reps": 7,
+        "weight": 40
+      },
+      {
+        "name": "Pec Fly Mach",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 100
+      },
+      {
+        "name": "Triceps Pushdown",
+        "videoUrl": "https://www.youtube.com/watch?v=1YWmy9nAG4w",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 40
+      },
+      {
+        "name": "Triceps Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=WafoYhUzZWg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 11,
+        "weight": 90
+      },
+      {
+        "name": "Elliptical",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 50
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 100
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "day": 2,
+    "exercises": [
+      {
+        "name": "Conv. Shoulder Press Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=B5fgfzKowEY",
+        "warmup": "10r w & 8r w",
+        "sets": 3,
+        "reps": 15,
+        "weight": 10
+      },
+      {
+        "name": "Leg Press Machine",
+        "videoUrl": "https://youtube.com/video/3ay5clgGzCM/edit",
+        "warmup": "10r 40w & 8r 50w",
+        "sets": 3,
+        "reps": 7,
+        "weight": 130
+      },
+      {
+        "name": "Leg Extension Machine",
+        "videoUrl": "https://www.youtube.com/watch?v=coSJojmeXjg",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 105
+      },
+      {
+        "name": "Prone Leg Curl Mach",
+        "videoUrl": "https://www.youtube.com/watch?v=4iP50lqK8CY",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 80
+      },
+      {
+        "name": "Treadmill",
+        "videoUrl": null,
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 50
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 100
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "day": 3,
+    "exercises": [
+      {
+        "name": "One Arm DB Row",
+        "videoUrl": "https://www.youtube.com/watch?v=4DcabuTK74c",
+        "warmup": "10r 15w & 8r 20w",
+        "sets": 3,
+        "reps": 7,
+        "weight": 50
+      },
+      {
+        "name": "Seated Cable Pulldown",
+        "videoUrl": "https://www.youtube.com/watch?v=Y8GnW6Q9-NE",
+        "warmup": null,
+        "sets": 3,
+        "reps": 9,
+        "weight": 100
+      },
+      {
+        "name": "Dumbbell Curl",
+        "videoUrl": "https://www.youtube.com/watch?v=Rd78IkSZLKk",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 25
+      },
+      {
+        "name": "Arm Curl Machine",
+        "videoUrl": "https://player.vimeo.com/video/1093849325?h=4b426c9750",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 65
+      },
+      {
+        "name": "Seated Calf (PL)",
+        "videoUrl": "https://www.youtube.com/watch?v=Yx2lW5spOyo",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 50
+      },
+      {
+        "name": "Back Extension Machine",
+        "videoUrl": "https://youtube.com/video/QQJ5IxZrg3I/edit",
+        "warmup": null,
+        "sets": 3,
+        "reps": 7,
+        "weight": 100
+      }
+    ]
+  }
+]
